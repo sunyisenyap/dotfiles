@@ -1,0 +1,21 @@
+[user]
+	name = Nama Lengkap Kamu
+	email = @gmail.com
+
+[core]
+	editor = nano
+
+[alias]
+	st = status
+	co = checkout
+	br = branch
+	lg = log --oneline --graph --decorate --all
+
+[color]
+	ui = auto
+
+[push]
+	default = current
+
+[pull]
+	rebase = false

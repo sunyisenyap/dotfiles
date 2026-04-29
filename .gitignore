@@ -1,0 +1,14 @@
+
+✅ **Save**
+
+---
+
+
+```bash
+cat > .gitignore << 'EOF'
+# Personal config yang nggak boleh di-share
+~*
+*.swp
+*.log
+.env
+EOF
